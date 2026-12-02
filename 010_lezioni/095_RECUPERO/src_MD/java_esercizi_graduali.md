@@ -1,7 +1,7 @@
-# Programmazione di base in Java: metodo ed esercizi graduali
+# Programmazione di base in Java: metodo ed esercizi graduali (versione unificata)
 
 
-**NON SOSTITUISCE IL LIBRO DI TESTO, CHE RESTA FONDAMENTALE E UNICO RIFERIMENTO UFFICIALE PER TUTTI GLI ASPETTI DIDATTICI**
+**Questo documento non sostituisce il libro di testo, che resta l'unico riferimento ufficiale per tutti gli aspetti didattici.**
 
 Percorso di esercizi graduali sui concetti fondamentali della programmazione, per il recupero e il consolidamento.  
 Ogni concetto è presentato prima in forma indipendente dal linguaggio (diagramma di flusso e pseudo-codice), poi in Java.
@@ -32,6 +32,7 @@ Ogni concetto è presentato prima in forma indipendente dal linguaggio (diagramm
   - Tappa 13 - Classi come contenitori di dati
   - Tappa 14 - Riferimenti e memoria
   - Tappa 15 - Classi, package e jar
+- Parte 10 - Glossario
 
 ---
 
@@ -76,6 +77,36 @@ Gli esercizi sono graduali proprio per individuare il **primo punto di difficolt
 - il primo concetto non chiaro, se si tratta di teoria (pagina e frase del libro di testo o di questo documento)
 
 Le informazioni si possono fornire anche in privato quando è preferibile.
+
+## Come consultare il documento
+
+Il documento **non va letto tutto di seguito**: si apre la tappa che serve. Tutte le tappe hanno lo stesso ordine, quindi si trova subito ciò che si cerca. Le tabelle, gli schemi e gli esempi svolti sono pensati per essere **consultati mentre si fanno gli esercizi**.
+
+| Simbolo | Significato |
+|---|---|
+| **[B]** | esercizio di base: da svolgere nell'ordine |
+| **[A]** | esercizio di approfondimento: facoltativo |
+| `> 12` | valore digitato dall'utente, negli esempi di esecuzione |
+| `codice` | istruzione o nome da scrivere come è scritto |
+| **Suggerimento** | aiuto nascosto: si apre cliccando sulla riga |
+
+## Un percorso graduale e personalizzabile
+
+Il percorso è fatto di esercizi **piccoli e graduali**, che si possono adattare a ciascuno:
+
+- frasi brevi, **un'idea per volta**, parole importanti in **grassetto**
+- tabelle e schemi da usare come **mappa di consultazione** durante gli esercizi
+- formato elettronico: si può leggere con la sintesi vocale e con caratteri ingranditi
+- gli esercizi si fanno **uno alla volta, nell'ordine**
+- quantità e tempi si concordano con il docente: è meglio farne pochi, bene e con regolarità
+
+Suggerimenti pratici:
+
+- **copiare e incollare** gli esempi, poi modificarli: si evitano gli errori di battitura
+- usare un editor con colori e rientri automatici: aiuta a vedere dove si aprono e si chiudono le parentesi `{ }`
+- in Java le **maiuscole contano**: `Scanner` e `scanner` sono due nomi diversi; l'editor suggerisce i nomi corretti
+- dare alle variabili nomi leggibili (`somma`, `eta`) ed evitare nomi che si confondono (`l`, `I`, `1`, `O`, `0`)
+- se un esercizio non riesce, fare una pausa e segnalare il punto preciso in cui ci si è bloccati
 
 ---
 
@@ -133,6 +164,8 @@ Strumenti diversi da quelli usati in classe vanno usati solo dopo aver imparato 
 
 # Parte 4 - Le attività dello sviluppo software
 
+*Parte di approfondimento: si può leggere dopo le prime tappe.*
+
 Le attività seguenti ricorrono, in misura diversa, in tutti gli sviluppi software. Le metodologie di sviluppo vere e proprie, non necessarie a questo livello, le definiscono in dettaglio. I quattro passi della Parte 3 ne sono una versione semplificata.
 
 | Attività | Nel mondo del lavoro | In questi esercizi |
@@ -148,6 +181,15 @@ Le attività seguenti ricorrono, in misura diversa, in tutti gli sviluppi softwa
 ---
 
 # Parte 5 - Gli strumenti di sviluppo del JDK
+
+**In breve, per le prime tappe**: bastano due comandi, da scrivere nella cartella che contiene il file:
+
+```text
+javac Ciao.java     compila il file (crea Ciao.class)
+java Ciao           esegue il programma
+```
+
+Le sezioni su più file, package, classpath e jar servono dalla **tappa 15**: prima si possono saltare.
 
 ## Dal codice sorgente all'esecuzione
 
@@ -394,6 +436,9 @@ Il manifest si scrive in un file di testo (per esempio `manifest.txt`, terminato
 | creare un jar eseguibile | `jar --create --file app.jar --main-class it.scuola.app.Main -C out .` |
 | eseguire un jar | `java -jar app.jar` |
 | controllare il contenuto di un jar | `jar --list --file app.jar` |
+| creare un jar con il solo package geometria | `jar --create --file geometria.jar -C out it/scuola/geometria` |
+| compilare usando un jar | `javac -d outapp -cp geometria.jar src/it/scuola/app/Main.java` |
+| eseguire con cartella e jar | `java -cp outapp:geometria.jar it.scuola.app.Main` |
 
 Su Windows il separatore del classpath è `;` invece di `:`.
 
@@ -535,6 +580,38 @@ Lettura con `Scanner`:
 - **Assegnamento**  
   `x = 5;` significa "metti 5 in x", non "x è uguale a 5". Il valore precedente viene perso.
 
+I cinque tipi principali:
+
+| Tipo | Contiene | Esempio |
+|---|---|---|
+| `int` | numero intero | `int eta = 16;` |
+| `double` | numero con la virgola | `double prezzo = 2.5;` |
+| `char` | un solo carattere, tra apici singoli | `char voto = 'A';` |
+| `boolean` | vero o falso | `boolean ok = true;` |
+| `String` | testo, tra virgolette doppie | `String nome = "Anna";` |
+
+Dichiarare e assegnare:
+
+```java
+int x;        // dichiarazione: crea la variabile
+x = 5;        // assegnamento: mette 5 in x
+int y = 7;    // le due cose insieme
+```
+
+Regole per i nomi delle variabili:
+
+- lettere, cifre e il simbolo `_`; **non** si inizia con una cifra
+- niente spazi
+- maiuscole e minuscole sono diverse (`eta` e `Eta`)
+- il nome deve dire cosa contiene: `somma`, non `a`
+
+Stampare:
+
+- `System.out.println(x);` stampa e **va a capo**
+- `System.out.print(x);` stampa e **resta sulla stessa riga**
+
+Commenti: tutto ciò che segue `//` su una riga è ignorato dal computer e serve a spiegare il codice.
+
 Diagramma di flusso della sequenza:
 
 ```mermaid
@@ -578,6 +655,14 @@ public class Doppio {
 
 L'operatore `+` tra un testo e un numero li unisce (concatenazione): `"Il doppio e' " + 14` produce `"Il doppio e' 14"`.
 
+Il programma, riga per riga:
+
+- `import java.util.Scanner;` serve per usare lo `Scanner`, che legge da tastiera. Si scrive sempre all'inizio.
+- `public class Doppio` dà il nome alla classe, che deve essere uguale al nome del file (`Doppio.java`).
+- `public static void main(String[] args)` è il punto da cui parte il programma. Per ora si copia così.
+- `Scanner sc = new Scanner(System.in);` crea `sc`, che legge dalla tastiera. Per ora si copia così.
+- le parentesi graffe `{ }` racchiudono un blocco di istruzioni; ogni istruzione termina con `;`.
+
 Esempio di esecuzione:
 
 ```text
@@ -592,7 +677,47 @@ Il doppio e' 14
 
 Stampare il messaggio `Hello world`. Compilare con `javac` ed eseguire con `java` da linea di comando (vedi Parte 5).
 
-#### E1.2 [B] Stampare una variabile
+#### E1.2 [B] Più righe di testo
+
+Stampare su tre righe il proprio nome, il cognome e la classe, usando `println`. Poi stampare gli stessi tre dati sulla stessa riga, separati da uno spazio, usando `print`.
+
+```text
+Anna
+Rossi
+3A
+Anna Rossi 3A
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+`println` stampa e poi va a capo. `print` stampa e resta sulla stessa riga. Per lo spazio: `System.out.print(" ");`.
+
+</details>
+
+#### E1.3 [B] Trova gli errori
+
+Il programma seguente contiene **tre errori**. Copiarlo in un file `Errori.java`, compilarlo, leggere i messaggi del compilatore (Parte 6) e correggere un errore alla volta, ricompilando dopo ogni correzione.
+
+```java
+public class Errori {
+    public static void main(String[] args) {
+        System.out.println("Ciao")
+        int x = 5;
+        system.out.println(x);
+        System.out.println("Fine);
+    }
+}
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+Cercare: un `;` mancante, una lettera maiuscola o minuscola sbagliata, un testo senza le virgolette di chiusura.
+
+</details>
+
+#### E1.4 [B] Stampare una variabile
 
 Dichiarare una variabile intera `num`, assegnarle il valore 5 e stamparla preceduta dal testo `num = `.
 
@@ -600,16 +725,35 @@ Dichiarare una variabile intera `num`, assegnarle il valore 5 e stamparla preced
 num = 5
 ```
 
-#### E1.3 [B] Cambiare valore
+#### E1.5 [B] Cambiare valore
 
-Partendo da E1.2: dopo la stampa, assegnare a `num` il valore 8 e stamparla di nuovo.
+Partendo da E1.4: dopo la stampa, assegnare a `num` il valore 8 e stamparla di nuovo.
 
 ```text
 num = 5
 num = 8
 ```
 
-#### E1.4 [B] Leggere un numero
+#### E1.6 [B] I tipi di variabile
+
+Dichiarare cinque variabili, una per ogni tipo: `int`, `double`, `char`, `boolean`, `String`. Assegnare a ciascuna un valore a scelta e stamparle, una per riga, con una frase che indica il tipo.
+
+```text
+int: 16
+double: 2.5
+char: A
+boolean: true
+String: Anna
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+Il testo (`String`) si scrive tra virgolette doppie `"Anna"`; il singolo carattere (`char`) tra apici singoli `'A'`.
+
+</details>
+
+#### E1.7 [B] Leggere un numero
 
 Leggere un numero intero da tastiera e stamparlo.
 
@@ -619,9 +763,9 @@ Inserisci un numero:
 Hai inserito 42
 ```
 
-#### E1.5 [B] Leggere un numero con la virgola
+#### E1.8 [B] Leggere un numero con la virgola
 
-Come E1.4, ma con un numero di tipo `double`.
+Come E1.7, ma con un numero di tipo `double`.
 
 ```text
 Inserisci un numero: 
@@ -638,7 +782,7 @@ Nella stampa e nel codice sorgente, invece, Java usa sempre il punto.
 
 </details>
 
-#### E1.6 [B] Leggere una parola
+#### E1.9 [B] Leggere una parola
 
 Leggere una parola e stamparla.
 
@@ -655,7 +799,19 @@ Ciao Anna
 
 </details>
 
-#### E1.7 [A] Scambio di due variabili
+#### E1.10 [B] Leggere più dati
+
+Leggere il nome (una parola) e l'età (un intero) e stampare una frase.
+
+```text
+Come ti chiami?
+> Anna
+Quanti anni hai?
+> 16
+Anna ha 16 anni
+```
+
+#### E1.11 [A] Scambio di due variabili
 
 Assegnare `a = 3` e `b = 8`, scambiarne i valori e stamparli.
 
@@ -697,6 +853,21 @@ Il resto della divisione è lo strumento principale per molti esercizi successiv
 | `n % 2 != 0` | n è dispari |
 | `n % 5 == 0` | n è multiplo di 5 |
 
+**Precedenza**: `*`, `/`, `%` si calcolano prima di `+` e `-`, come in matematica. Nel dubbio, usare le **parentesi**: `(2 + 3) * 4` vale 20, `2 + 3 * 4` vale 14.
+
+**Operatori logici**: tabella dei risultati.
+
+| a | b | `a && b` (e) | `a \|\| b` (o) |
+|---|---|---|---|
+| true | true | true | true |
+| true | false | false | true |
+| false | true | false | true |
+| false | false | false | false |
+
+`!a` inverte il valore: `!true` vale `false`.
+
+Attenzione: in Java **non** si scrive `10 <= n <= 20`. Si scrivono due confronti uniti da `&&`: `n >= 10 && n <= 20`.
+
 ### Esempio svolto
 
 Problema: leggere i minuti totali e stamparli come ore e minuti.
@@ -724,7 +895,25 @@ System.out.println(ore + " ore e " + minuti + " minuti");
 
 ### Esercizi
 
-#### E2.1 [B] Le quattro operazioni
+#### E2.1 [B] Prevedi il risultato
+
+**Prima di scrivere codice**: calcolare su carta il valore di ciascuna espressione.
+
+| Espressione | Tuo risultato |
+|---|---|
+| `7 / 2` | |
+| `7 % 2` | |
+| `7.0 / 2` | |
+| `2 + 3 * 4` | |
+| `(2 + 3) * 4` | |
+| `10 % 3` | |
+| `5 / 10` | |
+| `5 % 10` | |
+| `20 / 4 / 2` | |
+
+Poi scrivere un programma che stampa tutti i valori e confrontarli con i propri. Per ogni risultato diverso, capire perché.
+
+#### E2.2 [B] Le quattro operazioni
 
 Leggere due interi `a` e `b` e stampare somma, differenza, prodotto, divisione intera e resto.
 
@@ -745,7 +934,7 @@ In una stampa le operazioni vanno tra parentesi: `"Somma: " + a + b` unisce i te
 
 </details>
 
-#### E2.2 [B] Media di due numeri
+#### E2.3 [B] Media di due numeri
 
 Leggere due interi e stampare la media con la virgola.
 
@@ -762,11 +951,38 @@ Media: 7.5
 
 </details>
 
-#### E2.3 [B] Pari o dispari (solo calcolo)
+#### E2.4 [B] Area e perimetro
+
+Leggere base e altezza di un rettangolo (numeri interi) e stampare area e perimetro.
+
+```text
+> 5
+> 3
+Area: 15
+Perimetro: 16
+```
+
+#### E2.5 [B] Da Celsius a Fahrenheit
+
+Leggere una temperatura in gradi Celsius (tipo `double`) e stamparla in gradi Fahrenheit. Formula: F = C * 9 / 5 + 32.
+
+```text
+> 100
+Fahrenheit: 212.0
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+Con `C` di tipo `double`, `C * 9 / 5` funziona. Provare a scrivere `9 / 5 * C`: il risultato è diverso. Perché? (Ricordare che `9 / 5` tra interi vale 1.)
+
+</details>
+
+#### E2.6 [B] Pari o dispari (solo calcolo)
 
 Leggere un intero e stampare il resto della divisione per 2. Provare con diversi numeri e osservare: per quali numeri il resto è 0?
 
-#### E2.4 [B] Valore di una condizione
+#### E2.7 [B] Valore di una condizione
 
 Leggere un intero `n` e stampare il valore delle espressioni `n > 10`, `n % 2 == 0`, `n > 10 && n % 2 == 0`.
 
@@ -777,7 +993,31 @@ n pari: true
 n > 10 e pari: true
 ```
 
-#### E2.5 [A] Cifre di un numero
+#### E2.8 [B] Intervalli e condizioni composte
+
+Leggere un intero `n` e stampare `true` o `false` per ciascuna di queste condizioni:
+
+- `n` è compreso tra 10 e 20 (estremi inclusi)
+- `n` è fuori dall'intervallo da 10 a 20
+- `n` è multiplo di 3 **e** di 5
+- `n` è multiplo di 3 **oppure** di 5
+
+```text
+> 15
+Tra 10 e 20: true
+Fuori da 10-20: false
+Multiplo di 3 e di 5: true
+Multiplo di 3 o di 5: true
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+In Java `10 <= n <= 20` **non funziona**. Si scrivono due confronti uniti da `&&`: `n >= 10 && n <= 20`.
+
+</details>
+
+#### E2.9 [A] Cifre di un numero
 
 Leggere un intero di tre cifre e stampare separatamente centinaia, decine e unità.
 
@@ -792,6 +1032,23 @@ Unita': 2
 <summary>Suggerimento</summary>
 
 Le unità sono `n % 10`; le centinaia sono `n / 100`; per le decine combinare `/` e `%`.
+
+</details>
+
+#### E2.10 [A] Che ore saranno?
+
+Leggere l'ora attuale (da 0 a 23) e un numero di ore `n`. Stampare che ora sarà tra `n` ore.
+
+```text
+> 21
+> 5
+Tra 5 ore saranno le 2
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+Dopo le 23 si riparte da 0: usare il resto della divisione per 24.
 
 </details>
 
@@ -847,6 +1104,29 @@ if (n > 0) {
     System.out.println("zero");
 }
 ```
+
+Un `if` può stare **dentro** un altro `if`: si chiama **if annidato**. Il secondo `if` viene controllato solo se il primo è vero (o falso, se è nel ramo `else`).
+
+```java
+if (eta >= 18) {
+    if (eta >= 65) {
+        System.out.println("adulto, oltre i 65 anni");
+    } else {
+        System.out.println("adulto");
+    }
+} else {
+    System.out.println("minorenne");
+}
+```
+
+Errori frequenti con `if`:
+
+| Errore | Effetto |
+|---|---|
+| `if (x = 5)` | non compila: `=` assegna, per confrontare serve `==` |
+| `if (x > 5);` | il `;` chiude l'`if` subito: l'istruzione dopo viene eseguita sempre |
+| `if (x > 5 && < 10)` | non compila: serve `x > 5 && x < 10` |
+| `if (nome == "Anna")` | confronto sbagliato per le stringhe: serve `equals` (tappa 12) |
 
 ### Esempio svolto
 
@@ -952,11 +1232,73 @@ Leggere il carattere con `char sesso = sc.next().charAt(0);` e confrontarlo con 
 
 </details>
 
-#### E3.10 [A] Il maggiore di tre
+#### E3.10 [B] Intervallo con if
+
+Leggere un intero e stampare `compreso` se è tra 10 e 20 (estremi inclusi), altrimenti `fuori`. Provare con 9, 10, 20 e 21: sono i casi limite.
+
+<details>
+<summary>Suggerimento</summary>
+
+Condizione composta con `&&` (vedi E2.8).
+
+</details>
+
+#### E3.11 [B] If annidati: il biglietto
+
+Un museo applica queste regole:
+
+- sotto i 6 anni: `ingresso gratuito`
+- da 6 anni in su: si chiede se si ha la tessera studente (`S` oppure `N`)
+  - `S`: `biglietto ridotto: 5 euro`
+  - `N`: `biglietto intero: 10 euro`
+  - altro carattere: `risposta non valida`
+
+```text
+> 30
+Hai la tessera studente? (S/N)
+> S
+biglietto ridotto: 5 euro
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+La domanda sulla tessera si fa solo dentro il ramo `else` del primo `if`: è un `if` dentro un altro `if`.
+
+</details>
+
+#### E3.12 [B] Trova l'errore
+
+Ognuno di questi frammenti ha un errore tipico. Per ciascuno: dire che cosa succede (non compila oppure stampa qualcosa di sbagliato) e correggerlo.
+
+```java
+// frammento A
+if (x = 5) {
+    System.out.println("x vale 5");
+}
+
+// frammento B
+if (x > 5);
+    System.out.println("x e' maggiore di 5");
+
+// frammento C
+if (x > 5 && < 10) {
+    System.out.println("x e' tra 5 e 10");
+}
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+A: `=` assegna, `==` confronta. B: c'è un `;` dopo la parentesi. C: ogni confronto deve avere i suoi due lati.
+
+</details>
+
+#### E3.13 [A] Il maggiore di tre
 
 Leggere tre interi e stampare il maggiore.
 
-#### E3.11 [A] Anno bisestile
+#### E3.14 [A] Anno bisestile
 
 Leggere un anno e stampare se è bisestile. Un anno è bisestile se è divisibile per 4 ma non per 100, oppure se è divisibile per 400 (2024 sì, 1900 no, 2000 sì).
 
@@ -1066,15 +1408,31 @@ switch (n) {
 }
 ```
 
-#### E4.6 [A] Switch su una stringa
+#### E4.6 [B] Giorni del mese
+
+Leggere il numero di un mese (da 1 a 12) e stampare quanti giorni ha (febbraio: 28). Per altri valori stampare `mese non valido`. Usare `switch` raggruppando i mesi con lo stesso risultato.
+
+```text
+> 4
+30 giorni
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+Mesi da 30 giorni: 4, 6, 9, 11. Più `case` consecutivi senza `break` condividono lo stesso codice (vedi l'esempio delle vocali).
+
+</details>
+
+#### E4.7 [A] Switch su una stringa
 
 Leggere una parola tra `rosso`, `giallo`, `verde` e stampare l'azione corrispondente del semaforo (`fermati`, `rallenta`, `passa`); per altre parole stampare `colore non valido`.
 
-#### E4.7 [A] Confronto if e switch
+#### E4.8 [A] Confronto if e switch
 
 Riscrivere E4.2 con una catena di `if ... else if`. Quale delle due versioni è più leggibile? Perché per E3.8 invece lo `switch` non è adatto?
 
-#### E4.8 [A] Switch con le frecce (Java 14 e successivi)
+#### E4.9 [A] Switch con le frecce (Java 14 e successivi)
 
 Riscrivere E4.2 con la forma `case 1 -> System.out.println("lunedi'");`. In questa forma non serve `break`: viene eseguito solo il codice dopo la freccia.
 
@@ -1110,6 +1468,8 @@ Due schemi ricorrenti:
   variabile che aumenta di 1 a ogni ripetizione: `conta = conta + 1;`
 - **accumulatore**  
   variabile che raccoglie un risultato, per esempio una somma: `somma = somma + x;`. Va inizializzata prima del ciclo (a 0 per una somma, a 1 per un prodotto).
+
+**Se il programma non si ferma** (ciclo infinito): premere **Ctrl+C** nel terminale. Poi controllare l'aggiornamento della variabile nel ciclo.
 
 ### Esempio svolto
 
@@ -1150,15 +1510,37 @@ Costruire una tabella come questa è il modo più efficace per capire un ciclo c
 
 ### Esercizi
 
-#### E5.1 [B] Contare da 0 a 10
+#### E5.1 [B] Tracing a mano
+
+Eseguire il codice **su carta**, copiando e completando la tabella. Solo dopo, eseguirlo al computer e confrontare.
+
+```java
+int i = 1;
+int somma = 0;
+while (i <= 4) {
+    somma = somma + i * 2;
+    i = i + 1;
+}
+System.out.println(somma);
+```
+
+| Ripetizione | i all'inizio | somma alla fine |
+|---|---|---|
+| 1 | 1 | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| controllo finale | | |
+
+#### E5.2 [B] Contare da 0 a 10
 
 Stampare i numeri da 0 a 10 (estremi inclusi), uno per riga.
 
-#### E5.2 [B] Contare all'indietro
+#### E5.3 [B] Contare all'indietro
 
 Stampare i numeri da 0 a -10 (estremi inclusi): 0, -1, -2, ..., -10.
 
-#### E5.3 [B] Numeri pari
+#### E5.4 [B] Numeri pari
 
 Stampare i numeri pari da 0 a 10 (estremi inclusi).
 
@@ -1173,7 +1555,7 @@ Due soluzioni possibili: aumentare la variabile di 2 a ogni ripetizione, oppure 
 
 </details>
 
-#### E5.4 [B] Multipli di 5
+#### E5.5 [B] Multipli di 5
 
 Stampare i multipli di 5 minori di 30, partendo da 0.
 
@@ -1181,7 +1563,50 @@ Stampare i multipli di 5 minori di 30, partendo da 0.
 0 5 10 15 20 25
 ```
 
-#### E5.5 [B] Somma dei numeri inseriti
+#### E5.6 [B] Il ciclo non termina: trova l'errore
+
+Ognuno di questi cicli non si ferma mai. Per ciascuno: spiegare perché e correggerlo. (Per fermare un programma bloccato: **Ctrl+C**.)
+
+```java
+// ciclo A
+int i = 0;
+while (i < 5) {
+    System.out.println(i);
+}
+
+// ciclo B
+int j = 10;
+while (j >= 0) {
+    System.out.println(j);
+    j = j + 1;
+}
+
+// ciclo C
+int k = 0;
+while (k < 5);
+{
+    System.out.println(k);
+    k = k + 1;
+}
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+Per ogni ciclo controllare i tre elementi: inizializzazione, condizione, aggiornamento. Quale è sbagliato o manca?
+
+</details>
+
+#### E5.7 [B] Somma da 1 a N
+
+Leggere un intero positivo `N` e stampare la somma dei numeri da 1 a `N`.
+
+```text
+> 5
+Somma: 15
+```
+
+#### E5.8 [B] Somma dei numeri inseriti
 
 Leggere numeri interi finché l'utente inserisce 0, poi stampare la somma dei numeri inseriti.
 
@@ -1200,7 +1625,27 @@ Leggere il primo numero prima del ciclo; nel corpo del ciclo sommare il numero e
 
 </details>
 
-#### E5.6 [B] Moltiplicazione con le somme
+#### E5.9 [B] Positivi e negativi
+
+Leggere numeri interi finché l'utente inserisce 0. Alla fine stampare quanti numeri positivi e quanti negativi sono stati inseriti (lo 0 finale non si conta).
+
+```text
+> 5
+> -2
+> 8
+> 0
+Positivi: 2
+Negativi: 1
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+Servono due contatori, inizializzati a 0 prima del ciclo.
+
+</details>
+
+#### E5.10 [B] Moltiplicazione con le somme
 
 Leggere due interi non negativi `m` e `n` e calcolare `m * n` sommando `n` volte `m`, senza usare l'operatore `*`.
 
@@ -1210,7 +1655,7 @@ Leggere due interi non negativi `m` e `n` e calcolare `m * n` sommando `n` volte
 4 * 3 = 12
 ```
 
-#### E5.7 [A] Divisione con le sottrazioni
+#### E5.11 [A] Divisione con le sottrazioni
 
 Leggere due interi positivi `a` e `b` e calcolare quoziente e resto della divisione intera sottraendo `b` da `a` finché è possibile, senza usare `/` e `%`.
 
@@ -1227,7 +1672,7 @@ Il quoziente è il numero di sottrazioni eseguite (un contatore); il resto è il
 
 </details>
 
-#### E5.8 [A] Conteggio delle cifre
+#### E5.12 [A] Conteggio delle cifre
 
 Leggere un intero positivo e stampare quante cifre ha.
 
@@ -1285,17 +1730,56 @@ La condizione descrive quando **ripetere**, cioè quando il dato è sbagliato. L
 
 ### Esercizi
 
-#### E6.1 [B] Numero positivo
+#### E6.1 [B] while o do-while? Prevedi l'output
+
+Che cosa stampa questo codice? Scrivere la risposta su carta, poi eseguirlo.
+
+```java
+int n = 10;
+
+while (n < 5) {
+    System.out.println("while");
+    n++;
+}
+
+do {
+    System.out.println("do-while");
+    n++;
+} while (n < 5);
+```
+
+Qual è la differenza tra i due cicli quando la condizione è falsa fin dall'inizio?
+
+#### E6.2 [B] Numero positivo
 
 Chiedere un intero positivo, ripetendo la richiesta finché il valore inserito è minore o uguale a zero. Alla fine stamparlo.
 
-#### E6.2 [B] Indovinello semplice
+#### E6.3 [B] Età valida
+
+Chiedere l'età di una persona, ripetendo la richiesta finché il valore non è compreso tra 0 e 120. Poi stampare `maggiorenne` oppure `minorenne`.
+
+```text
+Inserisci l'eta':
+> 200
+Inserisci l'eta':
+> 17
+minorenne
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+Prima il `do-while` per il controllo del dato, poi l'`if-else` per la stampa.
+
+</details>
+
+#### E6.4 [B] Indovinello semplice
 
 Il numero segreto è 10. Chiedere un numero con il messaggio `Inserisci un numero per indovinare: ` e ripetere la richiesta finché l'utente non inserisce 10; a quel punto stampare `Hai indovinato` e terminare.
 
-#### E6.3 [B] Indovinello con messaggi
+#### E6.5 [B] Indovinello con messaggi
 
-Come E6.2, ma dopo ogni tentativo sbagliato stampare `Non hai indovinato`.
+Come E6.4, ma dopo ogni tentativo sbagliato stampare `Non hai indovinato`.
 
 ```text
 Inserisci un numero per indovinare: 
@@ -1306,11 +1790,11 @@ Inserisci un numero per indovinare:
 Hai indovinato
 ```
 
-#### E6.4 [A] Indovinello con aiuto e tentativi
+#### E6.6 [A] Indovinello con aiuto e tentativi
 
-Come E6.3, ma dopo ogni tentativo sbagliato stampare `troppo alto` o `troppo basso`; alla fine stampare il numero di tentativi.
+Come E6.5, ma dopo ogni tentativo sbagliato stampare `troppo alto` o `troppo basso`; alla fine stampare il numero di tentativi.
 
-#### E6.5 [A] Menu ripetuto
+#### E6.7 [A] Menu ripetuto
 
 Mostrare un menu con le voci `1. Saluta`, `2. Stampa la data di oggi (scritta nel codice)`, `0. Esci`; eseguire la voce scelta e ripresentare il menu finché l'utente non sceglie 0. Usare `do-while` per la ripetizione e `switch` per la scelta.
 
@@ -1434,9 +1918,13 @@ Stampare i numeri dispari da N-1 a 0 usando `i -= 2`.
 
 #### E7.8 [B] Moltiplicazione con le somme
 
-Riscrivere E5.6 con un ciclo `for`. Quale delle due versioni è più naturale, e perché?
+Riscrivere E5.10 con un ciclo `for`. Quale delle due versioni è più naturale, e perché?
 
-#### E7.9 [B] Potenza
+#### E7.9 [B] Somma da 1 a N con il for
+
+Leggere un intero positivo `N` e stampare la somma dei numeri da 1 a `N` con un ciclo `for`. Confrontare con E5.7: quale versione è più breve?
+
+#### E7.10 [B] Potenza
 
 Leggere base e esponente (intero non negativo) e calcolare la potenza con un ciclo `for`, senza usare `Math.pow`.
 
@@ -1453,11 +1941,40 @@ Leggere base e esponente (intero non negativo) e calcolare la potenza con un cic
 
 </details>
 
-#### E7.10 [A] Fattoriale
+#### E7.11 [B] Media di N numeri
+
+Leggere un intero `N`, poi leggere `N` numeri e stampare la loro media con la virgola.
+
+```text
+> 3
+> 4
+> 7
+> 8
+Media: 6.333333333333333
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+Accumulatore per la somma, inizializzato a 0. Alla fine dividere per `N`, ricordando che tra interi la divisione è intera (vedi E2.3).
+
+</details>
+
+#### E7.12 [B] Quale ciclo scegliere?
+
+Per ciascuna situazione dire quale ciclo è più adatto (`for`, `while` o `do-while`) e perché. **Non serve scrivere il codice.**
+
+1. stampare la tabellina del 7
+2. chiedere una password finché è sbagliata
+3. leggere numeri finché l'utente inserisce 0
+4. stampare i numeri da 100 a 1
+5. chiedere un voto da 1 a 10, ripetendo se non è valido
+
+#### E7.13 [A] Fattoriale
 
 Leggere un intero n da 0 a 20 e calcolare n! = 1 * 2 * ... * n (0! vale 1). Usare una variabile di tipo `long`: con `int` il risultato è sbagliato già per 13!.
 
-#### E7.11 [A] for senza condizione e break
+#### E7.14 [A] for senza condizione e break
 
 Completare il codice in modo che il ciclo termini dopo 10 ripetizioni, usando l'istruzione `break` (che esce immediatamente dal ciclo).
 
@@ -1501,11 +2018,25 @@ Il ciclo interno viene eseguito 3 x 4 = 12 volte in totale. Le due variabili dev
 
 ### Esercizi
 
-#### E8.1 [B] Rettangolo
+#### E8.1 [B] Quante volte?
+
+Prima di eseguire: quanti asterischi stampa questo codice? Scrivere il numero, poi controllare.
+
+```java
+for (int a = 1; a <= 3; a++) {
+    for (int b = 1; b <= 5; b++) {
+        System.out.print("*");
+    }
+}
+```
+
+Poi rispondere, senza eseguire: se i limiti diventano `a <= 4` e `b <= 2`, quanti asterischi si stampano?
+
+#### E8.2 [B] Rettangolo
 
 Leggere numero di righe e di colonne e stampare un rettangolo di asterischi.
 
-#### E8.2 [B] Triangolo
+#### E8.3 [B] Triangolo
 
 Leggere un numero n e stampare un triangolo di n righe: la riga 1 ha un asterisco, la riga 2 ne ha due, e così via.
 
@@ -1524,13 +2055,32 @@ Il ciclo interno non ha un limite fisso: il suo limite è il numero della riga c
 
 </details>
 
-#### E8.3 [B] Tavola pitagorica
+#### E8.4 [B] Tavola pitagorica
 
 Stampare la tavola pitagorica da 1 a 10.
 
-#### E8.4 [A] Triangolo rovesciato
+#### E8.5 [A] Triangolo rovesciato
 
-Come E8.2, ma con la riga più lunga in alto.
+Come E8.3, ma con la riga più lunga in alto.
+
+#### E8.6 [A] Scacchiera
+
+Leggere numero di righe e di colonne e stampare una scacchiera con `#` e `.` alternati.
+
+```text
+> 3
+> 4
+# . # .
+. # . #
+# . # .
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+Il carattere dipende dalla parità della somma `riga + col`.
+
+</details>
 
 ---
 
@@ -1555,7 +2105,11 @@ Inserisci un intero positivo:
 4 pari
 ```
 
-#### E9.2 [A] Statistiche
+#### E9.2 [B] Tabellina con controllo
+
+Chiedere un numero da 1 a 10, ripetendo la richiesta finché non è valido (`do-while`). Poi stampare la sua tabellina (`for`).
+
+#### E9.3 [A] Statistiche
 
 Leggere numeri interi finché l'utente inserisce 0 e stampare: quanti numeri sono stati inseriti (escluso lo 0), la somma, il massimo, quanti sono pari.
 
@@ -1629,31 +2183,41 @@ Il `main` contiene anche una riga di prova con valori fissi: è un modo semplice
 
 Scrivere un metodo `saluta()` che non riceve parametri, non restituisce valori (`void`) e stampa `Hello world`. Chiamarlo tre volte dal `main`.
 
-#### E10.2 [B] Successivo
+#### E10.2 [B] Metodo con parametro, senza valore restituito
+
+Scrivere un metodo `static void stampaRiga(int n)` che stampa `n` asterischi sulla stessa riga e poi va a capo. Dal `main` chiamarlo con 3, 5 e 1.
+
+```text
+***
+*****
+*
+```
+
+#### E10.3 [B] Successivo
 
 Scrivere un metodo che riceve un intero e restituisce il valore aumentato di 1.
 
-#### E10.3 [B] Calcolo
+#### E10.4 [B] Calcolo
 
 Scrivere un metodo che riceve un intero, gli aggiunge 10 e restituisce il risultato moltiplicato per 2. Con 5 deve restituire 30.
 
-#### E10.4 [B] Non negativo
+#### E10.5 [B] Non negativo
 
 Scrivere un metodo che riceve un intero e restituisce un `boolean`: `true` se l'intero è maggiore o uguale a zero, `false` se è negativo.
 
-#### E10.5 [B] Pari
+#### E10.6 [B] Pari
 
 Scrivere un metodo `pari(n)` che restituisce `true` se n è pari. Usarlo nel `main` per stampare i numeri pari da 1 a 20.
 
-#### E10.6 [B] Due parametri
+#### E10.7 [B] Due parametri
 
 Scrivere un metodo che riceve due interi e restituisce il primo moltiplicato per 2 più il secondo moltiplicato per 3. Con 4 e 5 deve restituire 23.
 
-#### E10.7 [B] Minore di due
+#### E10.8 [B] Minore di due
 
 Scrivere un metodo che riceve due numeri `double` e restituisce il minore.
 
-#### E10.8 [B] Maggiore di tre
+#### E10.9 [B] Maggiore di tre
 
 Scrivere un metodo che riceve tre numeri `double` e restituisce il maggiore.
 
@@ -1664,15 +2228,19 @@ Si può usare al suo interno un metodo "maggiore di due" già scritto.
 
 </details>
 
-#### E10.9 [B] Potenza come metodo
+#### E10.10 [B] Potenza come metodo
 
-Trasformare E7.9 in un metodo `potenza(base, esponente)` e usarlo per stampare le potenze di 2 da 2^0 a 2^10.
+Trasformare E7.10 in un metodo `potenza(base, esponente)` e usarlo per stampare le potenze di 2 da 2^0 a 2^10.
 
-#### E10.10 [A] Aggiungere testo a una stringa
+#### E10.11 [B] Metodo con ciclo
+
+Scrivere un metodo `sommaFinoA(int n)` che restituisce la somma dei numeri da 1 a `n`. Con 5 deve restituire 15. Chiamarlo dal `main` con più valori.
+
+#### E10.12 [A] Aggiungere testo a una stringa
 
 Scrivere un metodo che riceve una `String` e restituisce una stringa formata dai caratteri del parametro seguiti da `xxx`. Con `"hello"` deve restituire `"helloxxx"`.
 
-#### E10.11 [A] Numero primo
+#### E10.13 [A] Numero primo
 
 Scrivere un metodo `primo(n)` che restituisce `true` se n è un numero primo (divisibile solo per 1 e per sé stesso). Usarlo per stampare i numeri primi minori di 50.
 
@@ -1750,7 +2318,17 @@ System.out.println("Massimo: " + massimo);
 
 Dove non indicato diversamente, usare un array di 5 interi.
 
-#### E11.1 [B] Inserire e stampare
+#### E11.1 [B] Indici e valori
+
+Dato l'array:
+
+```java
+int[] w = {7, 3, 5, 2, 4};
+```
+
+Rispondere **su carta**: quanto valgono `w[0]`, `w[3]`, `w.length`, `w[w.length - 1]`? Che cosa succede con `w[5]`? Poi scrivere un programma che stampa questi valori e confrontare.
+
+#### E11.2 [B] Inserire e stampare
 
 Leggere 5 numeri da tastiera, assegnarli agli elementi dell'array e stamparli con il loro indice.
 
@@ -1760,27 +2338,27 @@ v[1] = 3
 ...
 ```
 
-#### E11.2 [B] Somma
+#### E11.3 [B] Somma
 
 Popolare l'array e stampare la somma degli elementi.
 
-#### E11.3 [B] Media
+#### E11.4 [B] Media
 
 Popolare l'array e stampare la media degli elementi, con la virgola.
 
-#### E11.4 [B] Ricerca
+#### E11.5 [B] Ricerca
 
 Popolare l'array, leggere un numero da cercare e stampare `presente` o `non presente`.
 
-#### E11.5 [B] Conteggio dei pari
+#### E11.6 [B] Conteggio dei pari
 
 Popolare un array di 6 interi e stampare quanti elementi sono pari.
 
-#### E11.6 [B] Positivi e negativi
+#### E11.7 [B] Positivi e negativi
 
 Popolare un array di 6 interi e stampare quanti elementi sono positivi e quanti negativi (lo zero non si conta).
 
-#### E11.7 [B] Massimo e minimo
+#### E11.8 [B] Massimo e minimo
 
 Popolare l'array e stampare il massimo, il minimo e la differenza tra massimo e minimo.
 
@@ -1789,19 +2367,28 @@ Valori: 7 3 5 2 4
 Massimo: 7, minimo: 2, differenza: 5
 ```
 
-#### E11.8 [B] Al contrario
+#### E11.9 [B] Al contrario
 
 Popolare l'array e stampare gli elementi con il loro indice, dall'ultimo al primo.
 
-#### E11.9 [B] Copia rovesciata
+#### E11.10 [B] Copia rovesciata
 
 Creare due array di 5 elementi e popolare il primo. Copiare nel secondo gli elementi del primo in ordine inverso, poi stampare il secondo. Se il primo contiene `7 3 5 2 4`, il secondo deve contenere `4 2 5 3 7`.
 
-#### E11.10 [A] Array e metodo
+#### E11.11 [B] Raddoppiare gli elementi
+
+Popolare l'array, poi moltiplicare per 2 ogni elemento (modificando l'array stesso) e stamparlo.
+
+```text
+Prima: 7 3 5 2 4
+Dopo: 14 6 10 4 8
+```
+
+#### E11.12 [A] Array e metodo
 
 Scrivere un metodo `static int somma(int[] v)` che restituisce la somma degli elementi di un array e usarlo nel `main`. In Java la dimensione non va passata come parametro: il metodo la ricava con `v.length`.
 
-#### E11.11 [A] Ciclo for-each
+#### E11.13 [A] Ciclo for-each
 
 Java ha una forma di `for` che scorre tutti gli elementi senza usare l'indice:
 
@@ -1812,11 +2399,21 @@ for (int x : v) {
 }
 ```
 
-Riscrivere E11.2 con questa forma. Perché non è adatta a E11.8?
+Riscrivere E11.3 con questa forma. Perché non è adatta a E11.9?
 
-#### E11.12 [A] Array ordinato
+#### E11.14 [A] Array ordinato
 
 Popolare l'array e stampare `ordinato` se ogni elemento è minore o uguale al successivo, altrimenti `NON ordinato`.
+
+#### E11.15 [A] Posizione di un elemento
+
+Popolare l'array, leggere un numero da cercare e stampare la **posizione** (indice) del primo elemento uguale; se non c'è, stampare `-1`.
+
+```text
+Valori: 7 3 5 3 4
+> 3
+Posizione: 1
+```
 
 ---
 
@@ -1839,6 +2436,19 @@ System.out.println(s.charAt(0));  // c
 s = s + "!";                      // concatenazione: "ciao!"
 ```
 
+I metodi più usati, con `s = "Ciao"`:
+
+| Metodo | Cosa fa | Risultato |
+|---|---|---|
+| `s.length()` | numero di caratteri | 4 |
+| `s.charAt(1)` | carattere in posizione 1 (si parte da 0) | `i` |
+| `s.toUpperCase()` | tutto maiuscolo | `CIAO` |
+| `s.toLowerCase()` | tutto minuscolo | `ciao` |
+| `s.equals("Ciao")` | stesso testo? | `true` |
+| `s.equalsIgnoreCase("ciao")` | stesso testo, senza badare alle maiuscole | `true` |
+
+Questi metodi **non modificano** `s`: restituiscono un risultato, da salvare in una variabile (`String m = s.toUpperCase();`).
+
 **Il confronto tra stringhe si fa con `equals`, non con `==`**:
 
 ```java
@@ -1855,11 +2465,28 @@ Lettura di una riga dopo un numero: `nextInt()` lascia nel buffer l'a capo digit
 
 Leggere una parola e stamparne la lunghezza.
 
-#### E12.2 [B] Un carattere per riga
+#### E12.2 [B] Prima e ultima lettera
+
+Leggere una parola e stamparne la prima e l'ultima lettera.
+
+```text
+> programma
+Prima: p
+Ultima: a
+```
+
+<details>
+<summary>Suggerimento</summary>
+
+La prima lettera è `charAt(0)`. L'ultima è `charAt(s.length() - 1)`: l'ultimo indice è la lunghezza meno 1.
+
+</details>
+
+#### E12.3 [B] Un carattere per riga
 
 Leggere una parola e stamparne i caratteri uno per riga.
 
-#### E12.3 [B] Contare le vocali
+#### E12.4 [B] Contare le vocali
 
 Leggere una parola e stampare quante vocali contiene.
 
@@ -1870,17 +2497,49 @@ Scorrere i caratteri con un `for` e `charAt(i)`, e usare lo `switch` dell'esempi
 
 </details>
 
-#### E12.4 [B] Password
+#### E12.5 [B] Maiuscolo e minuscolo
+
+Leggere una parola e stamparla tutta in maiuscolo e tutta in minuscolo.
+
+<details>
+<summary>Suggerimento</summary>
+
+`s.toUpperCase()` e `s.toLowerCase()` **non modificano** `s`: restituiscono una nuova stringa. Usare il risultato: `String m = s.toUpperCase();`.
+
+</details>
+
+#### E12.6 [B] Password
 
 Il programma conosce una password scritta nel codice. Chiedere la password finché l'utente non inserisce quella corretta (`do-while` ed `equals`), poi stampare `accesso consentito`.
 
-#### E12.5 [A] Parola rovesciata
+#### E12.7 [B] Nome e cognome
+
+Leggere nome e cognome (due parole) e stamparli nell'ordine `Cognome Nome`, poi stampare le iniziali.
+
+```text
+> Anna
+> Rossi
+Rossi Anna
+A.R.
+```
+
+#### E12.8 [A] Parola rovesciata
 
 Leggere una parola e stamparla al contrario.
 
-#### E12.6 [A] Palindroma
+#### E12.9 [A] Palindroma
 
 Leggere una parola e stampare se è palindroma (si legge uguale nei due sensi, come `anna` o `radar`).
+
+#### E12.10 [A] Contare una lettera
+
+Leggere una parola e una lettera e stampare quante volte la lettera compare nella parola.
+
+```text
+> banana
+> a
+La lettera a compare 3 volte
+```
 
 ---
 
@@ -1958,7 +2617,18 @@ Definire una classe `Studente` con nome e voto. Creare un array di 3 studenti, a
 
 Partendo da E13.6, stampare solo gli studenti con voto maggiore o uguale a 6.
 
-#### E13.8 [A] Oggetto dentro un oggetto
+#### E13.8 [B] Il migliore
+
+Partendo da E13.6, stampare il nome dello studente con il voto più alto.
+
+<details>
+<summary>Suggerimento</summary>
+
+È lo schema del massimo (tappa 11): `Studente migliore = classe[0];` e poi, scorrendo gli altri, si sostituisce `migliore` quando si trova un voto maggiore.
+
+</details>
+
+#### E13.9 [A] Oggetto dentro un oggetto
 
 Definire una classe `Data` con giorno, mese e anno, e una classe `Evento` con il nome dell'evento e un campo di tipo `Data`. Creare un oggetto `Evento`, assegnare valori a tutti i campi e stamparli.
 
@@ -1973,7 +2643,7 @@ Anche il campo di tipo `Data` va creato con `new`: `e.data = new Data();`. Poi s
 
 </details>
 
-#### E13.9 [A] Menu per un contatto
+#### E13.10 [A] Menu per un contatto
 
 Definire una classe `Contatto` con nome e telefono. Realizzare un menu ripetuto con `do-while`:
 
@@ -1985,7 +2655,7 @@ Definire una classe `Contatto` con nome e telefono. Realizzare un menu ripetuto 
 
 Il programma gestisce un solo contatto: la voce 1 lo inserisce o lo sostituisce, la voce 2 lo stampa (o stampa `nessun contatto` se non è ancora stato inserito).
 
-#### E13.10 [A] Mini rubrica
+#### E13.11 [A] Mini rubrica
 
 Definire una classe `Contatto` con nome, telefono ed email. Il programma deve:
 
@@ -1993,7 +2663,7 @@ Definire una classe `Contatto` con nome, telefono ed email. Il programma deve:
 - stamparli tutti
 - leggere un nome e stampare i dati del contatto con quel nome, oppure `non trovato`
 
-#### E13.11 [A] Record (Java 16 e successivi)
+#### E13.12 [A] Record (Java 16 e successivi)
 
 Per classi che contengono solo dati, Java offre i **record**: `record Punto(int x, int y) {}` definisce una classe con due campi, un costruttore e i metodi `x()` e `y()` per leggerli. Riscrivere E13.4 con un record.
 
@@ -2042,11 +2712,33 @@ Eseguire il codice dell'esempio sopra stampando `a`, `b`, `v[0]` e `w[0]` alla f
 
 Leggere un numero n, creare un array di n interi, leggere i valori, stampare la loro somma.
 
-#### E14.3 [A] Metodo che modifica un array
+#### E14.3 [B] Riconoscere la NullPointerException
+
+Usare la classe `Studente` (nome e voto) della tappa 13 ed eseguire questo codice:
+
+```java
+Studente[] classe = new Studente[3];
+System.out.println(classe[0].nome);
+```
+
+Leggere il messaggio di errore, spiegare perché si verifica e correggere il codice in modo che stampi `Anna`.
+
+<details>
+<summary>Suggerimento</summary>
+
+Dopo `new Studente[3]` ogni elemento vale `null`: manca un `new Studente()` per l'elemento 0.
+
+</details>
+
+#### E14.4 [B] Confronto di stringhe: == o equals?
+
+Leggere due parole da tastiera e stampare il risultato di `a == b` e di `a.equals(b)`. Eseguire il programma digitando **la stessa parola** due volte. Cosa si osserva? Quale dei due confronti va usato?
+
+#### E14.5 [A] Metodo che modifica un array
 
 Scrivere un metodo `static void azzera(int[] v)` che mette a 0 tutti gli elementi, e un metodo `static void azzeraNumero(int x)` che esegue `x = 0;`. Chiamarli dal `main` e stampare i valori prima e dopo: perché il primo ha effetto e il secondo no?
 
-#### E14.4 [A] Copia vera di un array
+#### E14.6 [A] Copia vera di un array
 
 Scrivere un metodo che riceve un array e restituisce un **nuovo** array con gli stessi valori. Verificare che, modificando la copia, l'originale non cambia.
 
@@ -2123,7 +2815,29 @@ Scrivere la classe nel file `ClasseSemplicissima.java` e il `main` in un file `M
 
 Aggiungere a `ClasseSemplicissima` un costruttore che riceve come parametro il valore iniziale di `x`. Nel `main` creare un oggetto passando 10 al costruttore e stampare il valore con `getX()`.
 
-#### E15.3 [B] Punto nel piano
+<details>
+<summary>Suggerimento</summary>
+
+Se il parametro del costruttore si chiama `x` come l'attributo, scrivere `this.x = x;`: `this.x` è l'attributo, `x` è il parametro.
+
+</details>
+
+#### E15.3 [B] Contatore
+
+Scrivere la classe `Contatore` dell'esempio e aggiungere i metodi `decrementa()` e `azzera()`. Nel `main`: incrementare tre volte, decrementare una volta, stampare il valore (2), azzerare e stampare di nuovo (0).
+
+#### E15.4 [B] Setter con controllo
+
+Scrivere una classe `Voto` con un attributo privato `valore` (iniziale 6) e un metodo `setValore(int v)` che modifica `valore` **solo se** `v` è tra 1 e 10; altrimenti stampa `valore non valido` e lascia invariato il valore. Nel `main` provare con 8, 15 e 0, stampando il valore dopo ogni tentativo.
+
+<details>
+<summary>Suggerimento</summary>
+
+È il vantaggio degli attributi privati: tutti i valori passano dal setter, che può controllarli con un `if`.
+
+</details>
+
+#### E15.5 [B] Punto nel piano
 
 Scrivere una classe `PuntoNelPiano` con:
 
@@ -2133,7 +2847,7 @@ Scrivere una classe `PuntoNelPiano` con:
 
 Nel `main` creare due punti e stamparne le coordinate.
 
-#### E15.4 [B] Distanza tra due punti
+#### E15.6 [B] Distanza tra due punti
 
 Aggiungere a `PuntoNelPiano` un metodo `public double distanza(PuntoNelPiano altro)` che restituisce la distanza dal punto passato come parametro. La distanza tra (0, 0) e (3, 4) è 5.
 
@@ -2144,7 +2858,7 @@ Distanza = radice quadrata di (dx * dx + dy * dy), con dx e dy differenze tra le
 
 </details>
 
-#### E15.5 [B] Package
+#### E15.7 [B] Package
 
 Spostare `PuntoNelPiano` nel package `it.scuola.geometria` e la classe con il `main` nel package `it.scuola.app`, con la struttura di directory vista nella Parte 5 (`src/it/scuola/...`). Compilare con `javac -d out` ed eseguire con `java -cp out it.scuola.app.Main`.
 
@@ -2155,13 +2869,13 @@ Ogni file inizia con la riga `package ...;`. La classe `Main` deve importare `it
 
 </details>
 
-#### E15.6 [B] Jar eseguibile
+#### E15.8 [B] Jar eseguibile
 
-Partendo da E15.5, creare un jar eseguibile `geometria-app.jar` ed eseguirlo con `java -jar`. Controllare il contenuto con `jar --list`.
+Partendo da E15.7, creare un jar eseguibile `geometria-app.jar` ed eseguirlo con `java -jar`. Controllare il contenuto con `jar --list`.
 
-#### E15.7 [A] Libreria in un jar e classpath
+#### E15.9 [A] Libreria in un jar e classpath
 
-Partendo da E15.5:
+Partendo da E15.7:
 
 - mettere solo il package `it.scuola.geometria` in un jar `geometria.jar`
 - compilare `Main` in una directory separata `outapp`, indicando `geometria.jar` nel classpath di `javac`
@@ -2169,7 +2883,7 @@ Partendo da E15.5:
 - eseguirlo di nuovo senza `geometria.jar` nel classpath e annotare l'errore che si ottiene
 - comprimere la directory `out` in un file `classi.zip` (con un qualunque programma zip, partendo dal contenuto di `out`) ed eseguire il programma con `java -cp classi.zip it.scuola.app.Main`
 
-#### E15.8 [A] Collezione di punti
+#### E15.10 [A] Collezione di punti
 
 Scrivere una classe `Collezione` che contiene un array di 10 oggetti `PuntoNelPiano`. Il costruttore crea il punto di indice i con le coordinate x = i * 10 e y = 100 - i * 10. Un metodo `stampa()` stampa i punti, uno per riga:
 
@@ -2180,7 +2894,7 @@ x = 10.0, y = 90.0
 x = 90.0, y = 10.0
 ```
 
-#### E15.9 [A] Vettore dinamico di dimensione fissa
+#### E15.11 [A] Vettore dinamico di dimensione fissa
 
 Scrivere una classe `VettoreDinamico` che:
 
@@ -2189,10 +2903,41 @@ Scrivere una classe `VettoreDinamico` che:
 
 Nel `main` usare i metodi per assegnare 1 alla prima posizione e 100 all'ultima, poi stampare i due valori.
 
-#### E15.10 [A] Vettore dinamico di dimensione scelta
+#### E15.12 [A] Vettore dinamico di dimensione scelta
 
 Modificare `VettoreDinamico` in modo che la dimensione dell'array sia passata come parametro al costruttore. Aggiungere un metodo `getDimensione()`.
 
-#### E15.11 [A] Vettore dinamico ordinato
+#### E15.13 [A] Vettore dinamico ordinato
 
-Aggiungere a `VettoreDinamico` un metodo `public boolean ordinato()` (vedi E11.12). Nel `main` creare un oggetto, leggere i valori da tastiera, stampare tutti gli indici e i valori e poi `ordinato` oppure `NON ordinato`.
+Aggiungere a `VettoreDinamico` un metodo `public boolean ordinato()` (vedi E11.14). Nel `main` creare un oggetto, leggere i valori da tastiera, stampare tutti gli indici e i valori e poi `ordinato` oppure `NON ordinato`.
+
+---
+
+# Parte 10 - Glossario
+
+| Parola | Significato breve |
+|---|---|
+| **algoritmo** | sequenza di passi che risolve un problema |
+| **pseudo-codice** | algoritmo scritto a parole, senza regole rigide di un linguaggio |
+| **variabile** | contenitore con un nome e un tipo |
+| **tipo** | il genere di dato: `int`, `double`, `char`, `boolean`, `String` |
+| **assegnamento** | mettere un valore in una variabile (`x = 5;`) |
+| **condizione** | espressione che vale `true` o `false` |
+| **ciclo** | gruppo di istruzioni ripetute (`while`, `do-while`, `for`) |
+| **contatore** | variabile che conta le ripetizioni |
+| **accumulatore** | variabile che raccoglie un risultato (somma, prodotto) |
+| **sentinella** | valore speciale che segnala la fine dell'inserimento (per esempio 0) |
+| **tracing** | eseguire il codice a mano, riga per riga, con una tabella dei valori |
+| **metodo** | blocco di istruzioni con un nome, che si può chiamare |
+| **parametro** | dato che un metodo riceve |
+| **array** | sequenza di variabili dello stesso tipo, numerate da 0 |
+| **indice** | numero di posizione in un array o in una stringa |
+| **classe** | modello che descrive dati (e metodi) di una cosa |
+| **oggetto** | esemplare creato da una classe con `new` |
+| **attributo (campo)** | dato contenuto in un oggetto |
+| **costruttore** | metodo che inizializza un oggetto, eseguito da `new` |
+| **getter / setter** | metodi che leggono / modificano un attributo privato |
+| **package** | gruppo di classi con un nome |
+| **jar** | archivio che contiene classi compilate |
+| **classpath** | elenco dei posti dove Java cerca le classi |
+| **eccezione** | errore che interrompe il programma durante l'esecuzione |
