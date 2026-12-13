@@ -40,7 +40,7 @@ La memoria e i file temporanei di Claude Code restano sul vecchio PC. Le regole 
 | Percorso | Contenuto |
 |---|---|
 | `src_MD/` | lezioni `001`-`019` e `901`, ciascuna con il file `_soluzioni`; documenti `600` e `601` del progetto con assistente AI |
-| `recupero/src_MD/` | due originali invariati, `java_esercizi_guidati.md`, `java_esercizi_guidati_svolti.md`, cartella `img/` |
+| `095_RECUPERO/src_MD/` | due originali invariati, `java_esercizi_guidati.md`, `java_esercizi_guidati_svolti.md`, cartella `img/` |
 | `progetti/` | codice e cartelle dei progetti |
 | `_archivio/` | sorgenti sostituiti e vecchie cartelle |
 
