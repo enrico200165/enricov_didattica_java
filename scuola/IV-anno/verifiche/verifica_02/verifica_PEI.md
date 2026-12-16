@@ -15,9 +15,9 @@
 
 In ogni domanda segnare con una crocetta una sola risposta.
 
-Poi spiegare la scelta nelle due righe. Bastano poche parole.
+Solo chi NON ha disgrafia spiega poi la scelta nelle due righe. Bastano poche parole.
 
-La spiegazione serve a dimostrare che la risposta non è stata scelta a caso: senza spiegazione ci saranno zero punti.
+La spiegazione serve a dimostrare che la risposta non è stata scelta a caso: per chi NON ha disgrafia, senza spiegazione ci saranno zero punti.
 
 <div style="background:#eee; height:0.5em; margin-top:1.5em"></div>
 
@@ -31,7 +31,7 @@ A) `class A implements Saluto { }`
 B) `class A implements Saluto { public void addio() { } }`  
 C) `class A implements Saluto { public void ciao() { } }`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -47,7 +47,7 @@ A) `new`
 B) `class`  
 C) `throw`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -64,7 +64,7 @@ A) `Aereo v = new Volante();`
 B) `Volante v = new Volante();`  
 C) `Volante v = new Aereo();`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -84,7 +84,7 @@ A) `due`
 B) `uno due`  
 C) `uno`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -105,7 +105,7 @@ A) `male`
 B) `bene`  
 C) Niente.  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -121,7 +121,7 @@ A) Crea un oggetto.
 B) Stampa una parola.  
 C) Cancella un oggetto.  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -141,7 +141,7 @@ A) `errore`
 B) `ciao` e `errore`  
 C) `ciao`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -157,7 +157,7 @@ A) `implements`
 B) `catch`  
 C) `new`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -177,7 +177,7 @@ A) A cancellare il programma.
 B) A gestire un errore.  
 C) A creare un oggetto.  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -199,7 +199,7 @@ A) `Cane`
 B) `verso`  
 C) `Bau`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -217,7 +217,7 @@ A) `new`
 B) `class`  
 C) `interface`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -239,7 +239,7 @@ A) `salvato`
 B) `posto inesistente`  
 C) Niente.  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 

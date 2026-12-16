@@ -15,9 +15,9 @@
 
 In ogni domanda segnare con una crocetta una sola risposta.
 
-Poi spiegare la scelta nelle due righe. Bastano poche parole.
+Solo chi NON ha disgrafia spiega poi la scelta nelle due righe. Bastano poche parole.
 
-La spiegazione serve a dimostrare che la risposta non è stata scelta a caso: senza spiegazione ci saranno zero punti.
+La spiegazione serve a dimostrare che la risposta non è stata scelta a caso: per chi NON ha disgrafia, senza spiegazione ci saranno zero punti.
 
 <div style="background:#eee; height:0.5em; margin-top:1.5em"></div>
 
@@ -43,7 +43,7 @@ A) `creato`
 B) `creato` e poi `pagine negative`  
 C) `pagine negative`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -59,7 +59,7 @@ A) `class Borsa implements Chiudibile {  }`
 B) `class Borsa implements Chiudibile { void chiudi() { } }`  
 C) `class Borsa implements Chiudibile { public void chiudi() { } }`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -83,7 +83,7 @@ A) `apro guasto chiudo`
 B) `apro guasto`  
 C) `apro chiudo`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -106,7 +106,7 @@ A) `x.salpa();`
 B) `y.ancora();`  
 C) `y.salpa();`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -128,7 +128,7 @@ A) `sbagliato`
 B) `fatto`  
 C) Non stampa nulla.  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -144,7 +144,7 @@ A) `implements`
 B) `new`  
 C) `extends`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -160,7 +160,7 @@ A) `catch`
 B) `throw`  
 C) `throws`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -186,7 +186,7 @@ A) `Din Bum`
 B) `Din Din`  
 C) `Bum Din`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -210,7 +210,7 @@ A) `K M N`
 B) `K M`  
 C) `K L M N`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -230,7 +230,7 @@ A) `try { x.paga(); }`
 B) `x.paga();`  
 C) `try { x.paga(); } catch (Exception e) { }`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -255,7 +255,7 @@ A) Un errore.
 B) `Din`  
 C) `Bum`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
@@ -272,7 +272,7 @@ A) `Apribile x = new Apribile();`
 B) `Porta x = new Apribile();`  
 C) `Apribile x = new Porta();`  
 
-<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione della scelta:&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
+<div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span>Spiegazione (solo se NON hai disgrafia):&nbsp;</span><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 
 <div style="display:flex; align-items:flex-end; margin:1.5em 0 0 0"><span style="flex:1; border-bottom:2px dotted #000; height:1.3em"></span></div>
 

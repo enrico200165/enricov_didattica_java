@@ -1,6 +1,6 @@
 # Verifica PDP 1 (etichetta sul foglio: Var. E): soluzioni per il docente
 
-Domande nell'ordine del fascicolo. Risposta senza spiegazione = zero punti (domande a scelta e di output).
+Domande nell'ordine del fascicolo. La spiegazione è richiesta solo a chi NON ha disgrafia: per loro, risposta senza spiegazione = zero punti. Chi ha disgrafia è valutato sulla sola scelta.
 
 ---
 

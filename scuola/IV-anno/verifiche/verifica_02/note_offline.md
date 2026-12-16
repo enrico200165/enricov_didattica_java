@@ -13,7 +13,7 @@ Verifica su interfacce ed eccezioni; gli argomenti della verifica precedente com
 Le etichette E, F, G evitano di scrivere PDP o PEI sul foglio dello studente.
 
 - Le domande non sono numerate.
-- PDP e PEI: solo domande a scelta, senza suggerimenti; la spiegazione richiesta può essere di poche parole. Per la disgrafia valutare il contenuto e non la forma, o ammettere la spiegazione orale.
+- PDP e PEI: solo domande a scelta, senza suggerimenti; la spiegazione è richiesta solo a chi NON ha disgrafia e può essere di poche parole; chi ha disgrafia è valutato sulla sola scelta.
 - Il testo non indica il tempo; eventuale tempo aggiuntivo per PDP e PEI secondo i piani individuali.
 
 ### Precauzioni contro lo scambio di domande e risposte
@@ -21,7 +21,7 @@ Le etichette E, F, G evitano di scrivere PDP o PEI sul foglio dello studente.
 - Stessi 12 modelli nelle standard, con nomi, valori e in vari casi esito diversi (compila o no, eccezione o no).
 - Nessun modello occupa la stessa posizione in due varianti dello stesso tipo (tabelle sotto).
 - Ordine delle opzioni diverso fra le varianti.
-- Spiegazione obbligatoria: copiare una lettera o un valore non basta.
+- Spiegazione obbligatoria (nelle PDP e PEI solo per chi non ha disgrafia): copiare una lettera o un valore non basta.
 - Ogni pagina riporta variante, numero di pagina e spazio per le iniziali.
 - Studenti adiacenti, anche in diagonale, con varianti diverse; fascicoli distribuiti capovolti.
 - Sul banco solo penna e fascicolo; nessun cellulare o tablet.
